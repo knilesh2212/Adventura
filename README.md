@@ -1,21 +1,21 @@
-# Adventura (Travel & Tour E-Commerce Website)
+# Adventura
 
-## Overview
-
-This project is a responsive e-commerce website designed to facilitate the booking of travel packages. It uses PHP for server-side logic and phpMyAdmin for database management. The website includes an admin panel that allows administrators to manage travel packages and booking details efficiently.
+Adventura is a responsive travel and tour booking website. Visitors can browse destination packages and submit a booking request. The admin page lets staff review submitted bookings and add packages with images.
 
 ## Features
 
-- **Responsive Design**: Ensures compatibility across various devices, providing a seamless user experience.
-- **User Interface**: Intuitive and easy-to-navigate interface for browsing and booking travel packages.
-- **Admin Panel**: Allows administrators to manage travel packages and view booking details. Administrators can also add new travel packages directly via the panel.
+- Browse tour packages and featured destinations.
+- Submit trip details through the booking form.
+- Review current bookings and add new packages from the admin page.
+- Explore featured destinations in the homepage carousel.
 
-## Technologies Used
+## Tech Stack
 
-- **Frontend**: HTML, CSS, JavaScript
-- **Backend**: PHP
-- **Database**: phpMyAdmin
-- **Framework**: Bootstrap (for responsive design)
+- HTML, CSS, and JavaScript for the interface
+- Swiper for the homepage carousel
+- PHP and MySQLi for server-side logic
+- MySQL or MariaDB for package and booking data
+- phpMyAdmin for importing the database
 
 ## Screenshots
 <p>
@@ -32,38 +32,23 @@ This project is a responsive e-commerce website designed to facilitate the booki
 <img src="Screenshots/16.jpg" height="300px" style="border-radius:20px;">
 </p>
 
-## Installation
+## Run Locally with XAMPP
 
-To set up the project locally:
+1. Open a terminal in your XAMPP `htdocs` folder and clone the repository.
 
-1. **Clone the repository**:
    ```bash
-   git clone https://github.com/knilesh2212/your-repo-name.git
+   git clone https://github.com/knilesh2212/Adventura.git
    ```
 
-2. **Set up a local server**:  
-   Ensure you have a local server that supports PHP, such as:
-   - [XAMPP](https://www.apachefriends.org/index.html)
-   - [WAMP](https://www.wampserver.com/en/)
-   - [MAMP](https://www.mamp.info/en/)
+2. Start **Apache** and **MySQL** in the XAMPP Control Panel.
+3. Open [phpMyAdmin](http://localhost/phpmyadmin/), create a database named `book_db`, and import `Adventura/book_db.sql`.
+4. If your local database credentials differ from the defaults in the project, update the connection settings in `Code/package.php`, `Code/book_form.php`, `Code/admin.php`, and `Code/add_package.php`.
+5. Open the [Adventura homepage](http://localhost/Adventura/Code/) or the [admin page](http://localhost/Adventura/Code/admin.php).
 
-3. **Move the project files**:
-   - Copy the project files to the `htdocs` folder (for XAMPP) or the appropriate folder for your local server setup.
+## Project Files
 
-4. **Set up the database**:
-   - Open phpMyAdmin (usually available at `http://localhost/phpmyadmin`).
-   - Create a new database (e.g., `book_db`).
-   - Import the `book_db.sql` file into the newly created database.
-
-5. **Configure the database connection**:
-   - Ensure the database connection details in your PHP files (like `add_package.php`, `admin.php`, etc.) match the credentials of your local database.
-
-6. **Start the local server**:
-   - Launch your local server (XAMPP, WAMP, etc.).
-   - Ensure that Apache and MySQL are running.
-
-7. **Access the site**:
-   - Open your browser and navigate to:
-     ```
-     http://localhost/your-repo-name
-     ```
+| Path | Contents |
+| --- | --- |
+| `Code/` | Website pages, booking form, admin tools, and assets |
+| `book_db.sql` | Database schema and sample data |
+| `Screenshots/` | Project screenshots |
